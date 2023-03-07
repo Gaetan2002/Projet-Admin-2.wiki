@@ -61,13 +61,13 @@
 ## 4. Choix des solutions d'hébergement:
   - Détermination des critères de choix en regard des besoins:
     - Prix
-    - Performence
+    - Performances
     - Respect du développement durable
     - Sécurité
     - Flexibilité
     - Outils disponible
   - Identification des solutions possibles [8]:
-    - AWS(Amazon Web Service)
+    - AWS (Amazon Web Service)
     - GCP (Google Cloud Platform)
     - Azure
   - Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés: 
