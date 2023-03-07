@@ -65,9 +65,18 @@
     - Respect du développement durable
     - Sécurité
     - Flexibilité
-  - Identification des solutions possibles:
+    - Outils disponible
+  - Identification des solutions possibles [8]:
+    - AWS(Amazon Web Service)
+    - GCP (Google Cloud Platform)
+    - Azure
   - Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés: 
+    -
+    -
+    -
+    -
   - Présentation du choix et justification de la solution sélectionnée:
+
 ## 6. Bibliographies:
  - [1] [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89)
  - [2] [Serveur dédié](https://fr.ryte.com/wiki/Serveur_dédié#:~:text=Un%20serveur%20dédié%20offre%20généralement,disponibles%20uniquement%%2020pour%20le%20client)
@@ -75,3 +84,5 @@
  - [4] [CONSEILS HEBERGEMENT & SCRIPTS WEBMASTER OPEN SOURCE](https://hebergement.blog/quels-sont-les-avantages-et-inconvenients-dun-serveur-dedie-virtuel/)
  - [5] [Les 5 avantages de la migration vers le cloud](https://www.mydral.com/les-5-avantages-de-la-migration-vers-le-cloud/#:~:text=Optimisation%20des%20coûts,de%20leur%20propre%20infrastructure%20technologique.)
  - [6] [Avantages de travailler avec des services gérés dans le cloud](https://appmaster.io/fr/blog/avantages-des-services-geres-dans-le-cloud)
+ - [7] [Durabilité Azure](https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#overview)
+ - [8] [8 meilleures plates-formes d'hébergement Docker pour vos conteneurs](https://geekflare.com/fr/docker-hosting-platforms/)
