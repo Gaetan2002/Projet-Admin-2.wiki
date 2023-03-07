@@ -90,7 +90,9 @@
       de machines virtuelles qui utilise les trois plans (Manuel, Planifié, Dynamique) également expliqué.
 ## 5. Synthèse de la solution finale et de son architecture:
  - Description de l'ensemble et identification des éléments importants de l'infrastructure:
-   - 
+   - Les trois sites web seront hébergés sur un cloud. Le cloud choisis est AWS qui respecte une des principales et plus importante condition qu'est le 
+     développement durable. AWS propose une connexion à distance avec le protocole RDP ou l'adresse ipv6 tout en étant bien sécurisé. Comme voulu, il 
+     prend en charge la conteneurisation et offre même certaine fonctionnalité a ce sujet que d'autre fournisseur ne propose pas.
 
 ## 6. Bibliographies:
  - [1] [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89)
