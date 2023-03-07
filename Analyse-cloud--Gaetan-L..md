@@ -96,7 +96,7 @@
 
 ## 6. Bibliographies:
  - [1] Philippe, [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89) ,19 novembre 2021, consulté le 5 mars 2023
- - [2] [Serveur dédié] (https://fr.ryte.com/wiki/Serveur_dédié#:~:text=Un%20serveur%20dédié%20offre%20généralement,disponibles%20uniquement%%2020pour%20le%20client), consulté le 6 mars 2023
+ - [2] [Serveur dédié](https://fr.ryte.com/wiki/Serveur_dédié#:~:text=Un%20serveur%20dédié%20offre%20généralement,disponibles%20uniquement%%2020pour%20le%20client), consulté le 6 mars 2023
  - [3] [L'hébergement dédié, un serveur tout a toi](https://www.gouyhost.sn/hebergement-web/serveur-dedie)
  - [4] [CONSEILS HEBERGEMENT & SCRIPTS WEBMASTER OPEN SOURCE](https://hebergement.blog/quels-sont-les-avantages-et-inconvenients-dun-serveur-dedie-virtuel/)
  - [5] [Les 5 avantages de la migration vers le cloud](https://www.mydral.com/les-5-avantages-de-la-migration-vers-le-cloud/#:~:text=Optimisation%20des%20coûts,de%20leur%20propre%20infrastructure%20technologique.)
