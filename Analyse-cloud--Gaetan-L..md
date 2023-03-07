@@ -98,7 +98,7 @@
  - [1] Philippe, [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89) ,19 novembre 2021, consulté le 5 mars 2023
  - [2] [Serveur dédié](https://fr.ryte.com/wiki/Serveur_dédié#:~:text=Un%20serveur%20dédié%20offre%20généralement,disponibles%20uniquement%%2020pour%20le%20client), consulté le 6 mars 2023
  - [3] GOUYHOST,[L'hébergement dédié, un serveur tout a toi](https://www.gouyhost.sn/hebergement-web/serveur-dedie) , 2021 consulté le 6 mars 2023
- - [4] [CONSEILS HEBERGEMENT & SCRIPTS WEBMASTER OPEN SOURCE](https://hebergement.blog/quels-sont-les-avantages-et-inconvenients-dun-serveur-dedie-virtuel/)
+ - [4] S. Meriam, [CONSEILS HEBERGEMENT & SCRIPTS WEBMASTER OPEN SOURCE](https://hebergement.blog/quels-sont-les-avantages-et-inconvenients-dun-serveur-dedie-virtuel/) , 21 octobre 2018, consulté le 6 mars 2023
  - [5] [Les 5 avantages de la migration vers le cloud](https://www.mydral.com/les-5-avantages-de-la-migration-vers-le-cloud/#:~:text=Optimisation%20des%20coûts,de%20leur%20propre%20infrastructure%20technologique.)
  - [6] [Avantages de travailler avec des services gérés dans le cloud](https://appmaster.io/fr/blog/avantages-des-services-geres-dans-le-cloud)
  - [7] [Durabilité Azure](https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#overview)
