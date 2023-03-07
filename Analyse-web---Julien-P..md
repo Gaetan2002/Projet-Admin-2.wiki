@@ -2,10 +2,10 @@
 
 ## 1. Identification des besoins fonctionnels depuis le CdC :
 
-Le site web doit permettre la vente de produits en B2B (uniquement aux revendeurs)
-Il y a trois sites web : un site vitrine, un site de vente en ligne réservé aux revendeurs, et un site de gestion interne (ERP)
-Les sites b2b et ERP sont dynamiques en PHP/MySQL et alimentés par une base de données commune
-Les contrôles d'accès aux sites web doivent être testés
+- Le site web doit permettre la vente de produits en B2B (uniquement aux revendeurs)
+- Il y a trois sites web : un site vitrine, un site de vente en ligne réservé aux revendeurs, et un site de gestion interne (ERP)
+- Les sites b2b et ERP sont dynamiques en PHP/MySQL et alimentés par une base de données commune
+- Les contrôles d'accès aux sites web doivent être testés
 
 ## 2. Identification des besoins techniques :
 
@@ -29,15 +29,15 @@ Il faut donc :
 
 ### 3.1. Discussion des alternatives possibles :
 
-Pour le site vitrine, il est possible d'utiliser un générateur de site statique pour améliorer les performances
-Pour les sites b2b et ERP, il est possible d'utiliser un CMS (Content Management System) pour faciliter la gestion du contenu
-Pour la base de données commune, il est possible d'utiliser un système de gestion de base de données différent de MySQL, tel que PostgreSQL ou Oracle
+- Pour le site vitrine, il est possible d'utiliser un générateur de site statique pour améliorer les performances
+- Pour les sites b2b et ERP, il est possible d'utiliser un CMS (Content Management System) pour faciliter la gestion du contenu
+- Pour la base de données commune, il est possible d'utiliser un système de gestion de base de données différent de MySQL, tel que PostgreSQL ou Oracle
 
 ### 3.2. Justification du choix posé :
 
-Pour le site vitrine, nous recommandons d'utiliser un générateur de site statique car il améliore les performances, réduit les coûts d'hébergement et est plus facile à maintenir.
-Pour les sites b2b et ERP, nous recommandons d'utiliser un CMS car il facilite la gestion du contenu et permet une personnalisation plus facile du site.
-Pour la base de données commune, nous recommandons de rester sur MySQL car il est largement utilisé et dispose d'une communauté solide pour le support. Et que le client veut explicitement que les sites b2b et ERP soient dynamiques en PHP et MySQL.
+- Pour le site vitrine, nous recommandons d'utiliser un générateur de site statique car il améliore les performances, réduit les coûts d'hébergement et est plus facile à maintenir.
+- Pour les sites b2b et ERP, nous recommandons d'utiliser un CMS car il facilite la gestion du contenu et permet une personnalisation plus facile du site.
+- Pour la base de données commune, nous recommandons de rester sur MySQL car il est largement utilisé et dispose d'une communauté solide pour le support. Et que le client veut explicitement que les sites b2b et ERP soient dynamiques en PHP et MySQL.
 
 
 ### 3.3. Traduction du choix d'architecture en schéma réseau :
@@ -49,22 +49,22 @@ Le schéma du service Web de l’entreprise Woodytoys présenté à la figure 1,
 
 ## 4. Choix des solutions d'hébergement :
 ### 4.1. Détermination des critères de choix en regard des besoins :
-Coût
-Disponibilité
-Performances
-Sécurité
+- Coût
+- Disponibilité
+- Performances
+- Sécurité
 
 ### 4.2. Identification des solutions possibles pour l’hébergement :
 
-Hébergement partagé
-Serveur dédié
-Cloud
+- Hébergement partagé
+- Serveur dédié
+- Cloud
 
 ### 4.3. Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés :
 
-Hébergement partagé : coût abordable, performances limitées, sécurité partagée, disponibilité moyenne [1]
-Serveur dédié : coût élevé, performances élevées, sécurité dépendante de l'administrateur système, disponibilité élevée [1]
-Cloud : coût flexible, performances élevées, sécurité élevée, disponibilité élevée [1]
+- Hébergement partagé : coût abordable, performances limitées, sécurité partagée, disponibilité moyenne [1]
+- Serveur dédié : coût élevé, performances élevées, sécurité dépendante de l'administrateur système, disponibilité élevée [1]
+- Cloud : coût flexible, performances élevées, sécurité élevée, disponibilité élevée [1]
 ### 4.4. Présentation du choix et justification de la solution sélectionnée :
 
 Nous recommandons d'utiliser une solution d'hébergement en cloud, car elle offre des performances élevées, une sécurité élevée, une disponibilité élevée et un coût flexible. De plus, le cloud offre une grande flexibilité en matière de redimensionnement et de gestion des ressources, ce qui peut être utile pour s'adapter aux variations de trafic sur les sites web.
