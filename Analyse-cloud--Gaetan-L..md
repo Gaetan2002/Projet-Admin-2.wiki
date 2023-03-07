@@ -42,15 +42,18 @@
      - Avantages[5]
        - Optimisation des coût (payer que ce que vous utilisez)
        - Amélioration de la sécurité (outil spécialisé dans la sécurité, cryptage des données)
-       - Flexibilité et scalabilité :[5]La migration des installations physiques vers le cloud offre une plus grande 
+       - Flexibilité et scalabilité :[5] La migration des installations physiques vers le cloud offre une plus grande 
          réactivité de la part des entreprises, leur permettant de rester compétitives grâce à des réponses agiles 
          aux demandes du marché.
        - Adaptation facile et synchronisation (connaissances technique non nécessaire)
        - Technologie toujours à jour
      - Inconvénients [6]
        - Facteur de prix : 
-       - 
+       - Temps de sauvegarde
+       - Dépendance à internet (impossible de pouvoir accéder à vos bases de données si la connexion internet n'est pas fonctionnelle 
+         et robuste)
  - Justification du choix posé:
+   - 
  - Traduction du choix d'architecture en schéma réseau:
 
 ## 6. Bibliographies:
