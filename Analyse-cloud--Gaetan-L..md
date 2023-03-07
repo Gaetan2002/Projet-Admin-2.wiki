@@ -95,7 +95,7 @@
      prend en charge la conteneurisation et offre même certaine fonctionnalité a ce sujet que d'autre fournisseur ne propose pas.
 
 ## 6. Bibliographies:
- - [1]  Philippe [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89) ,le 19 novembre 2021
+ - [1] Philippe, [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89) ,19 novembre 2021, consulté le 5 mars 2023
  - [2] [Serveur dédié](https://fr.ryte.com/wiki/Serveur_dédié#:~:text=Un%20serveur%20dédié%20offre%20généralement,disponibles%20uniquement%%2020pour%20le%20client)
  - [3] [L'hébergement dédié, un serveur tout a toi](https://www.gouyhost.sn/hebergement-web/serveur-dedie)
  - [4] [CONSEILS HEBERGEMENT & SCRIPTS WEBMASTER OPEN SOURCE](https://hebergement.blog/quels-sont-les-avantages-et-inconvenients-dun-serveur-dedie-virtuel/)
