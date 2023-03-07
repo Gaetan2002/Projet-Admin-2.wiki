@@ -60,6 +60,11 @@
 
 ## 4. Choix des solutions d'hébergement:
   - Détermination des critères de choix en regard des besoins:
+    - Prix
+    - Performence
+    - Respect du développement durable
+    - Sécurité
+    - Flexibilité
   - Identification des solutions possibles:
   - Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés: 
   - Présentation du choix et justification de la solution sélectionnée:
