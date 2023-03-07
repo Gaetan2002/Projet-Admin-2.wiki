@@ -53,6 +53,9 @@
         - Dépendance à internet (impossible de pouvoir accéder à vos bases de données si la connexion internet n'est pas 
           fonctionnelle et robuste)
  - Justification du choix posé:
+   - Nous avons choisi le cloud, car il est très performent et nous ne payons que ce que nous utilisons donc un coût réduit. Le cloud 
+     offre une bonne sécurité , flexibilité et les technologies utilisées sont toujours mis à jour. Grâce a la scalabilité du cloud, 
+     cela permet une grande réactivité des entreprises par rapport a l'évolution du commerce.
  - Traduction du choix d'architecture en schéma réseau:
 
 ## 4. Choix des solutions d'hébergement:
