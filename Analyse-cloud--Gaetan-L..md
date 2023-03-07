@@ -88,6 +88,9 @@
       d'adapté selon ses besoins et a une implantation réseau dans le monde entier. AWS propose des fonctions et des performances que 
       lui seul possède telles que l'ECR Public comme expliquer plutôt , ou encore la mise a l'échelle automatique des instances 
       de machines virtuelles qui utilise les trois plans (Manuel, Planifié, Dynamique) également expliqué.
+## 5. Synthèse de la solution finale et de son architecture:
+ - Description de l'ensemble et identification des éléments importants de l'infrastructure:
+   - 
 
 ## 6. Bibliographies:
  - [1] [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89)
