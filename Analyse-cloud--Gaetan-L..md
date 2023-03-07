@@ -39,18 +39,24 @@
        de serveurs virtuel qui tourne sur une même machine. Le risque zero n'existe pas et est d'autant plus 
        important qu'il y a de serveurs virtuel.
    - Cloud
-     - Avantages
-       - 
-       - 
-       - 
-     - Inconvénients[3]
-       - 
+     - Avantages[5]
+       - Optimisation des coût (payer que ce que vous utilisez)
+       - Amélioration de la sécurité (outil spécialisé dans la sécurité, cryptage des données)
+       - Flexibilité et scalabilité :[5]La migration des installations physiques vers le cloud offre une plus grande 
+         réactivité de la part des entreprises, leur permettant de rester compétitives grâce à des réponses agiles 
+         aux demandes du marché.
+       - Adaptation facile et synchronisation (connaissances technique non nécessaire)
+       - Technologie toujours à jour
+     - Inconvénients [6]
+       - Facteur de prix : 
        - 
  - Justification du choix posé:
  - Traduction du choix d'architecture en schéma réseau:
 
 ## 6. Bibliographies:
  - [1] [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89)
- - [2] [Serveur dédié](https://fr.ryte.com/wiki/Serveur_dédié#:~:text=Un%20serveur%20dédié%20offre%20généralement,disponibles%20uniquement%20pour%20le%20client.)
+ - [2] [Serveur dédié](https://fr.ryte.com/wiki/Serveur_dédié#:~:text=Un%20serveur%20dédié%20offre%20généralement,disponibles%20uniquement%%2020pour%20le%20client)
  - [3] [L'hébergement dédié, un serveur tout a toi](https://www.gouyhost.sn/hebergement-web/serveur-dedie)
- - [4] [Conseil hebergement et scripts webmaster open source](https://hebergement.blog/quels-sont-les-avantages-et-inconvenients-dun-serveur-dedie-virtuel/)
+ - [4] [CONSEILS HEBERGEMENT & SCRIPTS WEBMASTER OPEN SOURCE](https://hebergement.blog/quels-sont-les-avantages-et-inconvenients-dun-serveur-dedie-virtuel/)
+ - [5] [Les 5 avantages de la migration vers le cloud](https://www.mydral.com/les-5-avantages-de-la-migration-vers-le-cloud/#:~:text=Optimisation%20des%20coûts,de%20leur%20propre%20infrastructure%20technologique.)
+ - [6] [Avantages de travailler avec des services gérés dans le cloud](https://appmaster.io/fr/blog/avantages-des-services-geres-dans-le-cloud)
