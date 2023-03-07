@@ -105,4 +105,4 @@
  - [8] Avi, [8 meilleures plates-formes d'hébergement Docker pour vos conteneurs](https://geekflare.com/fr/docker-hosting-platforms/) , 15 février 2023, consulté le 6 mars 2023
  - [9] E. Jones, [AWS vs Azure : Comparaison des géants du cloud computing](https://kinsta.com/fr/blog/aws-vs-azure/#:~:text=Elles%20diffèrent%20légèrement%20en%20ce,et%20son%20gestionnaire%20de%20session.) , 11 janvier 2023, consulté le 6 mars 2023
  - [10] E. Jones, [Google Cloud vs Azure en 2023 (comparaison des géants)](https://kinsta.com/fr/blog/google-cloud-vs-azure/) , 22 novembre 2022, consulté le 6 mars 2023
- - [11] [AWS favorise des solutions de développement durable](https://aws.amazon.com/fr/sustainability/)
+ - [11] AWS, [AWS favorise des solutions de développement durable](https://aws.amazon.com/fr/sustainability/) , consulté le 6 mars 2023
