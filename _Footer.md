@@ -1,0 +1,1 @@
+ChatGPT a été utilisé pour la mise en forme de l'analyse.
