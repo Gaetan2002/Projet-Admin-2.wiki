@@ -71,7 +71,23 @@
     - GCP (Google Cloud Platform)
     - Azure
   - Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés: 
+    - AWS:[9] protocole RDP utiliser, accès supplémentaire aux machines Windows via l'adresse ipv6, ECR Public(Amazon Elastic 
+      Containers Registry Public) offre la capacité unique de stocker, gérer, partager et déployer des images de conteneurs pour que 
+      chacun puisse les découvrir et les télécharger dans le monde entier. Il y a trois plans d'auto dimensionnement des instances de 
+      machines virtuelles qui sont disponible, manuel, planifié et dynamique. Amazon Auto Scaling prend en charge les trois tandis 
+      qu'Azure Autoscale ne prend en charge que les mises a l'échelle automatique dynamique et planifiée. Meilleur performance a 16 
+      cœur.
+    - Azure:[9][10] bcp de services gratuit, Protocole RDP utiliser, accès supplémentaire via Microsoft PowerShell (uniquement 
+      Windows),mondiale 
+      de centre de données
+    - GCP:[9][10] meilleur performance mono-cœurs, accès ssh intégré (création de clé ssh lorsque besoins), protocole RDP,réseau 
+      mondiale 
+      de centre de données
   - Présentation du choix et justification de la solution sélectionnée:
+    - Le fournisseur de cloud AWS est le plus adapté pour ce projet.[11] Il favorise le développement durable, est flexible, facile 
+      d'adapté selon ses besoins et a une implantation réseau dans le monde entier. AWS propose des fonctions et des performances que 
+      lui seul possède telles que l'ECR Public comme expliquer plutôt , ou encore la mise a l'échelle automatique des instances 
+      de machines virtuelles qui utilise les trois plans (Manuel, Planifié, Dynamique) également expliqué.
 
 ## 6. Bibliographies:
  - [1] [Hébergement mutualisé : les avantages et les inconvénients](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89)
@@ -82,3 +98,6 @@
  - [6] [Avantages de travailler avec des services gérés dans le cloud](https://appmaster.io/fr/blog/avantages-des-services-geres-dans-le-cloud)
  - [7] [Durabilité Azure](https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#overview)
  - [8] [8 meilleures plates-formes d'hébergement Docker pour vos conteneurs](https://geekflare.com/fr/docker-hosting-platforms/)
+ - [9] [AWS vs Azure : Comparaison des géants du cloud computing](https://kinsta.com/fr/blog/aws-vs-azure/#:~:text=Elles%20diffèrent%20légèrement%20en%20ce,et%20son%20gestionnaire%20de%20session.)
+ - [10] [Google Cloud vs Azure en 2023 (comparaison des géants)](https://kinsta.com/fr/blog/google-cloud-vs-azure/)
+ - [11] [AWS favorise des solutions de développement durable](https://aws.amazon.com/fr/sustainability/)
