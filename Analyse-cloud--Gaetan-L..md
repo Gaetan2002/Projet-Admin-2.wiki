@@ -71,10 +71,6 @@
     - GCP (Google Cloud Platform)
     - Azure
   - Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés: 
-    -
-    -
-    -
-    -
   - Présentation du choix et justification de la solution sélectionnée:
 
 ## 6. Bibliographies:
