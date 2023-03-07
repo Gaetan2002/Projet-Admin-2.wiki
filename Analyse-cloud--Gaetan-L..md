@@ -102,7 +102,7 @@
  - [5] Mydral, [Les 5 avantages de la migration vers le cloud](https://www.mydral.com/les-5-avantages-de-la-migration-vers-le-cloud/#:~:text=Optimisation%20des%20coûts,de%20leur%20propre%20infrastructure%20technologique.) , 8décembre 2022, consulté le 6 mars 2023
  - [6] AppMaster, [Avantages de travailler avec des services gérés dans le cloud](https://appmaster.io/fr/blog/avantages-des-services-geres-dans-le-cloud) , 8 septembre 2022, consulté le 6 mars 2023
  - [7] [Durabilité Azure](https://azure.microsoft.com/fr-fr/explore/global-infrastructure/sustainability/#overview)
- - [8] [8 meilleures plates-formes d'hébergement Docker pour vos conteneurs](https://geekflare.com/fr/docker-hosting-platforms/)
+ - [8] Avi, [8 meilleures plates-formes d'hébergement Docker pour vos conteneurs](https://geekflare.com/fr/docker-hosting-platforms/) , 15 février 2023, consulté le 6 mars 2023
  - [9] [AWS vs Azure : Comparaison des géants du cloud computing](https://kinsta.com/fr/blog/aws-vs-azure/#:~:text=Elles%20diffèrent%20légèrement%20en%20ce,et%20son%20gestionnaire%20de%20session.)
  - [10] [Google Cloud vs Azure en 2023 (comparaison des géants)](https://kinsta.com/fr/blog/google-cloud-vs-azure/)
  - [11] [AWS favorise des solutions de développement durable](https://aws.amazon.com/fr/sustainability/)
