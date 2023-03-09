@@ -16,7 +16,7 @@
 
 ## 3. Identification des choix architecturaux à poser: 
  - Discussion des alternatives possibles:
-   - Hébergement mutualisé[1], partage le même serveur avec plusieurs entreprises.
+   - Hébergement mutualisé[[1]](https://www.7-dragons.com/entreprenariat/hebergement-mutualise-les-avantages-et-les-inconvenients/#Quest-ce_quun_hebergement_mutualise%E2%80%89), partage le même serveur avec plusieurs entreprises.
       - Avantages:
         - Accessible a tout type d'entreprise.
         - Tarif accessible.
@@ -25,29 +25,29 @@
         - Adapté aux petites et moyennes entreprises (généralement juste pour leurs sites vitrine).
         - Plafond des ressources partagées limité.
         - Performances du serveur.
-    - Serveur dédié[2][3], est un serveur physique entièrement dédié à un seul client.
+    - Serveur dédié[[2]](https://fr.ryte.com/wiki/Serveur_dédié#:~:text=Un%20serveur%20dédié%20offre%20généralement,disponibles%20uniquement%%2020pour%20le%20client)[[3]](https://www.gouyhost.sn/hebergement-web/serveur-dedie), est un serveur physique entièrement dédié à un seul client.
       - Avantages:
         - Mémoire peut être adapté aux performances requise.
         - Performance du serveur ajustable sans problème lors d'un projet web important.
         - Sécurité pour le locataire car aucun autre site avec une mauvaise sécurité n'affecte son site.
-      - Inconvénients[3]:
+      - Inconvénients[[3]](https://www.gouyhost.sn/hebergement-web/serveur-dedie):
         - Coût élevé
         - Administration très complexe: nécessite de bonne compétence pour la maintenance et la sécurisation du 
          serveur.
-      - Il y a aussi le serveur dédié virtuel[4], qui est la même chose que le classique sauf qu'une machine physique est 
+      - Il y a aussi le serveur dédié virtuel [[4]](https://hebergement.blog/quels-sont-les-avantages-et-inconvenients-dun-serveur-dedie-virtuel/), qui est la même chose que le classique sauf qu'une machine physique est 
         partagé par plusieurs serveurs virtuel. Il porte comme inconvénients, des performances réduite dû aux nombres 
         de serveurs virtuel qui tourne sur une même machine. Le risque zero n'existe pas et est d'autant plus 
         important qu'il y a de serveurs virtuel.
     - Cloud
-      - Avantages[5]:
+      - Avantages[[5]](https://www.mydral.com/les-5-avantages-de-la-migration-vers-le-cloud/#:~:text=Optimisation%20des%20coûts,de%20leur%20propre%20infrastructure%20technologique.):
         - Optimisation des coût (payer que ce que vous utilisez)
         - Amélioration de la sécurité (outil spécialisé dans la sécurité, cryptage des données)
-        - Flexibilité et scalabilité :[5] La migration des installations physiques vers le cloud offre une plus grande 
+        - Flexibilité et scalabilité :[[5]](https://www.mydral.com/les-5-avantages-de-la-migration-vers-le-cloud/#:~:text=Optimisation%20des%20coûts,de%20leur%20propre%20infrastructure%20technologique.) La migration des installations physiques vers le cloud offre une plus grande 
           réactivité de la part des entreprises, leur permettant de rester compétitives grâce à des réponses agiles 
           aux demandes du marché.
         - Adaptation facile et synchronisation (connaissances technique non nécessaire)
         - Technologie toujours à jour
-      - Inconvénients [6]:
+      - Inconvénients [[6]](https://appmaster.io/fr/blog/avantages-des-services-geres-dans-le-cloud):
         - Facteur de prix : 
         - Temps de sauvegarde
         - Dépendance à internet (impossible de pouvoir accéder à vos bases de données si la connexion internet n'est pas 
@@ -66,25 +66,25 @@
     - Sécurité
     - Flexibilité
     - Outils disponible
-  - Identification des solutions possibles [8]:
+  - Identification des solutions possibles [[8]](https://geekflare.com/fr/docker-hosting-platforms/):
     - AWS (Amazon Web Service)
     - GCP (Google Cloud Platform)
     - Azure
   - Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés: 
-    - AWS:[9] protocole RDP utiliser, accès supplémentaire aux machines Windows via l'adresse ipv6, ECR Public(Amazon Elastic 
+    - AWS:[[9]](https://kinsta.com/fr/blog/aws-vs-azure/#:~:text=Elles%20diffèrent%20légèrement%20en%20ce,et%20son%20gestionnaire%20de%20session.) protocole RDP utiliser, accès supplémentaire aux machines Windows via l'adresse ipv6, ECR Public(Amazon Elastic 
       Containers Registry Public) offre la capacité unique de stocker, gérer, partager et déployer des images de conteneurs pour que 
       chacun puisse les découvrir et les télécharger dans le monde entier. Il y a trois plans d'auto dimensionnement des instances de 
       machines virtuelles qui sont disponible, manuel, planifié et dynamique. Amazon Auto Scaling prend en charge les trois tandis 
       qu'Azure Autoscale ne prend en charge que les mises a l'échelle automatique dynamique et planifiée. Meilleur performance a 16 
       cœur.
-    - Azure:[9][10] bcp de services gratuit, Protocole RDP utiliser, accès supplémentaire via Microsoft PowerShell (uniquement 
+    - Azure:[[9]](https://kinsta.com/fr/blog/aws-vs-azure/#:~:text=Elles%20diffèrent%20légèrement%20en%20ce,et%20son%20gestionnaire%20de%20session.)[[10]](https://kinsta.com/fr/blog/google-cloud-vs-azure/) bcp de services gratuit, Protocole RDP utiliser, accès supplémentaire via Microsoft PowerShell (uniquement 
       Windows),mondiale 
       de centre de données
-    - GCP:[9][10] meilleur performance mono-cœurs, accès ssh intégré (création de clé ssh lorsque besoins), protocole RDP,réseau 
+    - GCP:[[9]](https://kinsta.com/fr/blog/aws-vs-azure/#:~:text=Elles%20diffèrent%20légèrement%20en%20ce,et%20son%20gestionnaire%20de%20session.)[[10]](https://kinsta.com/fr/blog/google-cloud-vs-azure/) meilleur performance mono-cœurs, accès ssh intégré (création de clé ssh lorsque besoins), protocole RDP,réseau 
       mondiale 
       de centre de données
   - Présentation du choix et justification de la solution sélectionnée:
-    - Le fournisseur de cloud AWS est le plus adapté pour ce projet.[11] Il favorise le développement durable, est flexible, facile 
+    - Le fournisseur de cloud AWS est le plus adapté pour ce projet.[[11]](https://aws.amazon.com/fr/sustainability/) Il favorise le développement durable, est flexible, facile 
       d'adapté selon ses besoins et a une implantation réseau dans le monde entier. AWS propose des fonctions et des performances que 
       lui seul possède telles que l'ECR Public comme expliquer plutôt , ou encore la mise a l'échelle automatique des instances 
       de machines virtuelles qui utilise les trois plans (Manuel, Planifié, Dynamique) également expliqué.
