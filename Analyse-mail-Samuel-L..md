@@ -28,7 +28,7 @@ La première option est a privilégier pour pouvoir la conteneurisé sur le clou
 
 * L'utilisation d'un logiciel de gestion des protocoles POP/IMAP et SMTP a été demandé par le client.
 
-* Dovecot et Postfix sont, pour nous, les meilleures solutions car ces ressources ont des outils qui permettent de faciliter la configuration. Postfix serait utiliser pour le protocole SMTP et DOvecot pour les protocoles POP/IMAP. En outre, ils possèdent les outils permettant de se configurer a deux. Néanmoins, il existe d'autres soltions qui aurait pu être choisies telles que Courrier Mail. Mais pour des questions de facilité d'utilisation et de configuration entre SMTP et POP/IMAP Postfix et Dovecot restent les meilleurs outils.
+* Dovecot [[1]](https://www.dovecot.org/) et Postfix [[2]](https://www.postfix.org/) sont, pour nous, les meilleures solutions car ces ressources ont des outils qui permettent de faciliter la configuration. Postfix serait utiliser pour le protocole SMTP et DOvecot pour les protocoles POP/IMAP. En outre, ils possèdent les outils permettant de se configurer a deux. Néanmoins, il existe d'autres soltions qui aurait pu être choisies telles que Courrier Mail. Mais pour des questions de facilité d'utilisation et de configuration entre SMTP et POP/IMAP Postfix et Dovecot restent les meilleurs outils.
 
 * Le logicel OfflineIMAP permet d'accéder à ses mails en étant déconnecté. Il serait donc bien pratique aux employés
 
@@ -45,3 +45,7 @@ La solution finale proposée consiste à mettre en place un serveur mail utilisa
 Pour répondre à ces besoins, nous avons identifié deux choix architecturaux : la mise en place d'un serveur mail en interne ou l'utilisation d'un service externe. Nous avons opté pour la première solution afin de pouvoir la conteneuriser sur le cloud. Dovecot et Postfix ont été choisis comme solutions logicielles pour gérer les protocoles POP/IMAP et SMTP en raison de leur facilité de configuration et de leurs outils adaptés. OfflineIMAP sera également utilisé pour permettre aux employés de consulter leurs mails hors ligne. Les employés pourront utiliser Outlook pour consulter leurs mails depuis n'importe quel poste disposant d'une connexion internet.
 
 Enfin, des backups réguliers des mails et des données seront effectués pour garantir l'intégrité des données en cas de pannes ou de pertes de données. L'ensemble de cette configuration permettra à Woodytoys de disposer d'un système de messagerie efficace et fiable pour répondre à leurs besoins professionnels.
+
+# 6. Bibliographie :
+[[1] https://www.dovecot.org/](https://www.dovecot.org/)
+[[2] https://www.postfix.org/](https://www.postfix.org/)
