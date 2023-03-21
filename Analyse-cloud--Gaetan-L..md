@@ -122,7 +122,7 @@
          fiabilité et réduit le temps de traitement ainsi que les ressources attribuées aux opérations quotidiennes.
   - Présentation du choix et justification de la solution sélectionnée:
     - Le fournisseur de cloud AWS est le plus adapté pour ce projet.[[11]](https://aws.amazon.com/fr/sustainability/) Il favorise le 
-      développement durable, est flexible, facile d'adapté selon ses besoins et a une implantation réseau dans le monde entier. AWS 
+      développement durable [[19]](https://aws.amazon.com/fr/sustainability/), est flexible, facile d'adapté selon ses besoins et a une implantation réseau dans le monde entier. AWS 
       propose des fonctions et des performances que lui seul possède telles que l'ECR Public comme expliquer plutôt , ou encore la 
       mise a l'échelle automatique des instances de machines virtuelles qui utilise les trois plans (Manuel, Planifié, Dynamique) 
       également expliqué. En plus de cela AWS propose un service spéciale sur la conteneurisation qui est Amazon ECS qui permet la 
@@ -154,3 +154,4 @@
  - [16] [Conteneurs chez AWS](https://aws.amazon.com/fr/containers/)
  - [17] [Multi-Cloud Application Delivery](https://www.nginx.com/solutions/cloud/)
  - [18] [NGINX on AWS](https://www.nginx.com/partners/amazon-web-services/)
+ - [19] [AWS favorise des solutions de développement durable](https://aws.amazon.com/fr/sustainability/)
