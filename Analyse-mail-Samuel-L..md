@@ -1,9 +1,9 @@
 # 1. Identification dans le cahier des charges des fonctionnalités et demandes liée au service :
 
-* Adresse mail unique pour chaque employé en suivant la forme [nom.prenom@woodytoys.be](mailto:nom.prenom@woddytoys.be).
+* Adresse mail unique pour chaque employé en suivant la forme [nom.prenom@l1-6.ephec-ti.be](mailto:nom.prenom@l1-6.ephec-ti.be).
 * Utilisation d'un client mail afin de permettre aux employés de parcourir et d'envoyer des mails depuis les locaux de l'entrprise.
 * Disponibilité aux employés de consulter leur mail en distanciel.
-* Adresses mail génériques : [contact@woodytoys.be](mailto:contact@woodytoys.be) (redirigée chez la secrétaire) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be) (redirigée sur les commerciaux).
+* Adresses mail génériques : [contact@l1-6.ephec-ti.be](mailto:contact@l1-6.ephec-ti.be) (redirigée chez la secrétaire) et [b2b@l1-6.ephec-ti.be](mailto:b2b@l1-6.ephec-ti.be) (redirigée sur les commerciaux).
 
 ***
 
@@ -40,7 +40,7 @@ La première option est a privilégier pour pouvoir la conteneurisé sur le clou
 
 # 5. Synthèse de la solution finale et de son architecture : Description de l'ensemble et identification des éléments importants de la configuration :
 
-La solution finale proposée consiste à mettre en place un serveur mail utilisant les protocoles POP/IMAP et SMTP pour répondre aux besoins du client, Woodytoys. Les employés de l'entreprise disposeront d'une adresse mail unique au format [nom.prenom@woodytoys.be](mailto:nom.prenom@woddytoys.be) et pourront utiliser un client mail pour envoyer et recevoir des mails depuis les locaux de l'entreprise ainsi qu'en distanciel. Les adresses génériques, [contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be), seront redirigées vers la secrétaire et les commerciaux, respectivement.
+La solution finale proposée consiste à mettre en place un serveur mail utilisant les protocoles POP/IMAP et SMTP pour répondre aux besoins du client, Woodytoys. Les employés de l'entreprise disposeront d'une adresse mail unique au format [nom.prenom@l1-6.ephec-ti.be](mailto:nom.prenom@woddytoys.be) et pourront utiliser un client mail pour envoyer et recevoir des mails depuis les locaux de l'entreprise ainsi qu'en distanciel. Les adresses génériques, [contact@l1-6.ephec-ti.be](mailto:contact@l1-6.ephec-ti.be) et [b2b@l1-6.ephec-ti.be](mailto:b2b@l1-6.ephec-ti.be), seront redirigées vers la secrétaire et les commerciaux, respectivement.
 
 Pour répondre à ces besoins, nous avons identifié deux choix architecturaux : la mise en place d'un serveur mail en interne ou l'utilisation d'un service externe. Nous avons opté pour la première solution afin de pouvoir la conteneuriser sur le cloud. Dovecot et Postfix ont été choisis comme solutions logicielles pour gérer les protocoles POP/IMAP et SMTP en raison de leur facilité de configuration et de leurs outils adaptés. OfflineIMAP sera également utilisé pour permettre aux employés de consulter leurs mails hors ligne. Les employés pourront utiliser Outlook pour consulter leurs mails depuis n'importe quel poste disposant d'une connexion internet.
 
