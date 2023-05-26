@@ -68,12 +68,12 @@ Les détails spécifiques de configuration du réseau, tels que l'adressage IP, 
 
 Il est important d'identifier des critères de sélection objectifs et conformes aux besoins de WoodyToys. Voici quelques critères pertinents à considérer :
 
-Performance : évaluer la capacité du serveur web à gérer efficacement le trafic attendu et à fournir des temps de réponse rapides.
-Sécurité : évaluer les fonctionnalités de sécurité offertes par le serveur web, telles que le support SSL/TLS, la gestion des certificats et les pare-feu applicatifs.
-Fiabilité : prendre en compte la réputation et la stabilité du serveur web, en s'appuyant sur des retours d'expérience d'autres utilisateurs et des statistiques de disponibilité.
-Support des technologies nécessaires : vérifier si le serveur web prend en charge les technologies utilisées dans les sites web de WoodyToys, telles que PHP, MySQL, etc.
-Facilité de configuration et de gestion : évaluer la convivialité de l'interface d'administration et la facilité de configuration du serveur web.
-Évolutivité : évaluer la capacité du serveur web à s'adapter à une augmentation future des besoins de l'entreprise.
+- Performance : évaluer la capacité du serveur web à gérer efficacement le trafic attendu et à fournir des temps de réponse rapides.
+- Sécurité : évaluer les fonctionnalités de sécurité offertes par le serveur web, telles que le support SSL/TLS, la gestion des certificats et les pare-feu applicatifs.
+- Fiabilité : prendre en compte la réputation et la stabilité du serveur web, en s'appuyant sur des retours d'expérience d'autres utilisateurs et des statistiques de disponibilité.
+- Support des technologies nécessaires : vérifier si le serveur web prend en charge les technologies utilisées dans les sites web de WoodyToys, telles que PHP, MySQL, etc.
+- Facilité de configuration et de gestion : évaluer la convivialité de l'interface d'administration et la facilité de configuration du serveur web.
+- Évolutivité : évaluer la capacité du serveur web à s'adapter à une augmentation future des besoins de l'entreprise.
 
 
 
