@@ -24,85 +24,116 @@ Il faut donc :
 - Faire une base de donnée
 - Trouver comment héberger les sites et la base de données
 
+## 3. Choix Architecturaux :
+Pour répondre à la question des choix architecturaux, il est essentiel de déterminer où héberger les sites web de WoodyToys. Voici quelques considérations :
+- Hébergement sur un seul serveur : cette option peut convenir aux sites web à faible trafic et aux ressources limitées. Un seul serveur web peut être utilisé pour héberger tous les sites web de l'entreprise.
+- Hébergement sur plusieurs serveurs : si les sites web de WoodyToys connaissent un trafic élevé ou nécessitent une haute disponibilité, une architecture distribuée peut être mise en place. Cela implique la répartition de la charge sur plusieurs serveurs en utilisant des techniques de mise en cache, de répartition de charge et de mise en cluster.
 
-## 3. Identification des choix architecturaux à poser :
+Le choix final dépendra des besoins spécifiques de l'entreprise, de la prévision du trafic des sites web et des ressources disponibles.
 
-### 3.1. Discussion des alternatives possibles :
+## 4. Infrastructure réseau :
 
-- Pour le site vitrine, il est possible d'utiliser un générateur de site statique pour améliorer les performances
-- Pour les sites b2b et ERP, il est possible d'utiliser un CMS (Content Management System) pour faciliter la gestion du contenu
-- Pour la base de données commune, il est possible d'utiliser un système de gestion de base de données différent de MySQL, tel que PostgreSQL ou Oracle
-
-### 3.2. Justification du choix posé :
-
-- Pour le site vitrine, nous recommandons d'utiliser un générateur de site statique car il améliore les performances, réduit les coûts d'hébergement et est plus facile à maintenir.
-- Pour les sites b2b et ERP, nous recommandons d'utiliser un CMS car il facilite la gestion du contenu et permet une personnalisation plus facile du site.
-- Pour la base de données commune, nous recommandons de rester sur MySQL car il est largement utilisé et dispose d'une communauté solide pour le support. Et que le client veut explicitement que les sites b2b et ERP soient dynamiques en PHP et MySQL.
+Pour l'infrastructure réseau de WoodyToys, il est important de déterminer les machines, les serveurs et les configurations nécessaires. La configuration réseau proposée est la suivante :
 
 
-### 3.3. Traduction du choix d'architecture en schéma réseau :
+              +-------------------+
+              | Serveur Web 1     |
+              |                   |
+              |  IP: xxx.xxx.xxx  |
+              +-------------------+
+                       |
+                       |
+                       |
+              +-------------------+
+              | Serveur Web 2     |
+              |                   |
+              |  IP: xxx.xxx.xxx  |
+              +-------------------+
+                       |
+                       |
+                       |
+              +-------------------+
+              | Serveur de Base   |
+              | de Données        |
+              |                   |
+              |  IP: xxx.xxx.xxx  |
+              +-------------------+
 
-![Schéma Analyse Web-1](https://user-images.githubusercontent.com/101929037/223356555-ad152ab3-b7e3-4565-8f4c-e72e73e67a8a.jpg)
-> Figure 1 : Schéma architecture service web pour l’entreprise Woodytoys
+Dans cette configuration, WoodyToys utilisera deux serveurs web dédiés (Serveur Web 1 et Serveur Web 2) pour héberger les sites web, et un serveur de base de données dédié pour stocker les données utilisées par les sites. Chaque serveur aura une adresse IP unique pour faciliter la gestion et les communications.
 
-Le schéma du service Web de l’entreprise Woodytoys présenté à la figure 1, montre bien qu’il y aura 3 sites distincts. On peut voir sur le schéma que le site ERP et que le site b2b sont alimentés par la même base de données.
+Les détails spécifiques de configuration du réseau, tels que l'adressage IP, les sous-réseaux et les autres paramètres réseau, devront être définis en fonction des besoins et des exigences de l'entreprise.
 
-## 4. Choix des solutions d'hébergement :
-### 4.1. Détermination des critères de choix en regard des besoins :
-- Coût
-- Disponibilité
-- Performances
-- Sécurité
+## 5. Choix du serveur web :
+### 5.1. Identification des critères de sélection :
 
-### 4.2. Identification des solutions possibles pour l’hébergement :
+Il est important d'identifier des critères de sélection objectifs et conformes aux besoins de WoodyToys. Voici quelques critères pertinents à considérer :
 
-- Hébergement partagé
-- Serveur dédié
-- Cloud
-
-### 4.3. Classification des solutions identifiées en regard des critères, sur base d'éléments factuels référencés :
-
-- Hébergement partagé : coût abordable, performances limitées, sécurité partagée, disponibilité moyenne [1]
-- Serveur dédié : coût élevé, performances élevées, sécurité dépendante de l'administrateur système, disponibilité élevée [1]
-- Cloud : coût flexible, performances élevées, sécurité élevée, disponibilité élevée [1]
-### 4.4. Présentation du choix et justification de la solution sélectionnée :
-
-Nous recommandons d'utiliser une solution d'hébergement en cloud, car elle offre des performances élevées, une sécurité élevée, une disponibilité élevée et un coût flexible. De plus, le cloud offre une grande flexibilité en matière de redimensionnement et de gestion des ressources, ce qui peut être utile pour s'adapter aux variations de trafic sur les sites web.
-
-### 4.5 Choix du serveur web a utilisé : 
-
-#### 4.5.1 Comparatif des serveurs web sur le marché [2] [3]
-
-- Apache HTTP Server : c'est le serveur web le plus utilisé sur internet. Il est open source, multi-plateforme et prend en charge de nombreux modules pour une grande flexibilité.
-- Nginx : c'est un serveur web rapide et léger, idéal pour les sites à fort trafic. Il est souvent utilisé comme serveur proxy inverse pour accélérer les sites web et améliorer leur sécurité.
-- Microsoft IIS : c'est un serveur web propriétaire de Microsoft qui est intégré à Windows Server. Il est facile à installer et à configurer pour les développeurs .NET, mais moins flexible que Apache.
-- Lighttpd : c'est un serveur web open source et léger qui est souvent utilisé pour les sites web à forte demande de contenu statique. Il est compatible avec FastCGI, SCGI, CGI et plusieurs autres protocoles.
-- Caddy : c'est un serveur web moderne et facile à utiliser qui est conçu pour simplifier la configuration des sites web. Il prend en charge le protocole HTTP/2 et le chiffrement SSL automatique, ainsi que d'autres fonctionnalités utiles pour les développeurs web.
-
-#### 4.5.2 Choix final : 
+Performance : évaluer la capacité du serveur web à gérer efficacement le trafic attendu et à fournir des temps de réponse rapides.
+Sécurité : évaluer les fonctionnalités de sécurité offertes par le serveur web, telles que le support SSL/TLS, la gestion des certificats et les pare-feu applicatifs.
+Fiabilité : prendre en compte la réputation et la stabilité du serveur web, en s'appuyant sur des retours d'expérience d'autres utilisateurs et des statistiques de disponibilité.
+Support des technologies nécessaires : vérifier si le serveur web prend en charge les technologies utilisées dans les sites web de WoodyToys, telles que PHP, MySQL, etc.
+Facilité de configuration et de gestion : évaluer la convivialité de l'interface d'administration et la facilité de configuration du serveur web.
+Évolutivité : évaluer la capacité du serveur web à s'adapter à une augmentation future des besoins de l'entreprise.
 
 
-Comme le cahier des charges mentionne que les sites web existants ont été développés en PHP et MySQL, il est probable que vous utilisiez Apache HTTP Server ou Nginx car ils sont largement utilisés pour héberger des sites web PHP.
 
-En outre, Apache et Nginx offrent également une grande flexibilité et un large éventail de fonctionnalités, ce qui est utile si vous avez besoin de personnaliser ou de configurer les paramètres du serveur en fonction des besoins de votre application.
+### 5.2. Collecte d'informations et analyse comparative :
 
-En fin de compte, le choix du serveur web dépendra de plusieurs facteurs tels que les exigences de l'application, les compétences techniques de l'équipe de développement et les préférences personnelles.
+Pour collecter des informations et effectuer une analyse comparative, il est recommandé de consulter des sources fiables telles que les sites web des fournisseurs, les évaluations d'experts et les retours d'expérience d'autres utilisateurs. Voici une liste de serveurs web populaires à considérer :
 
-En tenant compte de tout cela, nous proposons au client d’utiliser apache comme serveur web.
+- Apache HTTP Server [2] : Un serveur web open source largement utilisé, offrant une grande flexibilité et une large communauté de soutien.
+- Nginx [1]: Un serveur web léger et performant, adapté aux sites à fort trafic et aux architectures distribuées.
+- Microsoft IIS [3] : Un serveur web développé par Microsoft, souvent utilisé avec des technologies Microsoft telles que ASP.NET.
+- LiteSpeed [4] : Un serveur web haute performance, réputé pour sa rapidité et son efficacité énergétique.
+En analysant ces options en fonction des critères identifiés, il est possible de créer un tableau comparatif pour faciliter la prise de décision :
 
-## 5. Synthèse de la solution finale et de son architecture :
-Description de l'ensemble et identification des éléments importants de l'infrastructure :
 
-Les trois sites web (site vitrine, site b2b et ERP) seront hébergés sur une plateforme de cloud.
-Le site vitrine sera généré statiquement en HTML/CSS pour améliorer les performances.
-Les sites b2b et ERP seront basés sur un CMS pour faciliter la gestion du contenu.
-Les sites b2b et ERP utiliseront une base de données MySQL commune pour stocker les données.
-Les contrôles d'accès aux sites web seront testés pour garantir la sécurité.
-La solution d'hébergement en cloud sera choisie en fonction de ses avantages en termes de performances, de sécurité, de disponibilité et de coût. Et le serveur web choisi sera apache car c’est un des serveur web les plus connu ce qui veut dire que la communauté est grande et que donc le support est grand et les aides seront nombreuses. De plus Apache est fortement utilisé pour les sites contenant du PHP.
+| Serveur Web       | Performance | Sécurité | Fiabilité | Support des technologies | Facilité de gestion | Évolutivité | 
+| ---               |     :-:     |   :-:    |    :-:    |           :-:            |          :-:        |      :-:    |
+| Apache HTTP Server|     4/5	  |   3/5    |	  4/5	 |           5/5	    |          4/5	  |      4/5    |
+| Nginx	            |     5/5	  |   4/5    |    4/5	 |           4/5	    |          4/5	  |      5/5    |
+| Microsoft IIS	    |     3/5	  |   4/5    |    3/5	 |           3/5	    |          3/5	  |      3/5    |
+| LiteSpeed	    |     5/5	  |   5/5    |    5/5	 |           4/5	    |          4/5	  |      5/5    |
 
-En résumé, la solution proposée pour le service web de WoodyToys consiste à utiliser un site vitrine statique en HTML/CSS, des sites b2b et ERP dynamiques en PHP/MySQL basés sur un CMS, et une base de données MySQL commune pour stocker les données. Le tout sera hébergé sur une plateforme de cloud pour assurer des performances élevées, une sécurité élevée, une disponibilité élevée et un coût flexible. Les contrôles d'accès aux sites web seront testés pour garantir la sécurité. 
 
-Bibliographie
-[1] A. Reisacher, [Hébergement web partagé, dédié, VPS, cloud : avantages et inconvénients](https://www.blogdumoderateur.com/hebergement-web-partage-dedie-vps-cloud-avantages-inconvenients/), 11 avril 2022, consulté le 5/3/2023
-[2] Wikipédia, [Serveur Web](https://fr.wikipedia.org/wiki/Serveur_web), création 2006, dernière modification le 12/02/2023, consulté le 6/03/2023
-[3] T. Jankov, [Nginx vs Apache : La comparaison des serveurs Web](https://kinsta.com/fr/blog/nginx-vs-apache/), 22/11/2022, consulté le 6/03/2023
+### 5.3. Recommandation :
+
+En fonction de l'analyse comparative, nous recommandons d'utiliser Nginx comme serveur web pour les sites web de WoodyToys. Nginx offre de bonnes performances, une sécurité solide, une fiabilité élevée, un bon support des technologies nécessaires, une facilité de gestion et une évolutivité élevée.
+
+
+## 6. Configuration et administration :
+
+La configuration et l'administration du serveur web Nginx peuvent être effectuées en suivant les bonnes pratiques recommandées par le fournisseur et en référençant la documentation officielle. 
+Voici quelques éléments de configuration et d'administration à considérer :
+
+- Installation et configuration de Nginx sur les serveurs web.
+- Configuration des fichiers de virtual hosts pour chaque site web hébergé.
+- Configuration des paramètres de sécurité, tels que l'utilisation de SSL/TLS, la gestion des certificats et la configuration des pare-feux applicatifs.
+- Surveillance régulière des journaux d'accès et d'erreur pour détecter les problèmes potentiels.
+- Mise à jour régulière de Nginx en installant les mises à jour de sécurité et les correctifs recommandés.
+- Il est recommandé de se référer à la documentation officielle de Nginx et de consulter des ressources supplémentaires spécialisées pour obtenir des informations détaillées sur la configuration et l'administration spécifiques à Nginx.
+
+Dans le cadre de l'administration et de la configuration des machines et des serveurs, il est important de prendre en compte les éléments suivants :
+- Sélectionner des machines et des serveurs adaptés aux besoins de l'entreprise en termes de capacité, de performance et de sécurité.
+- Définir les configurations matérielles telles que la quantité de mémoire RAM, la puissance du processeur, la capacité de stockage, etc.
+- Mettre en place des sauvegardes régulières des données pour assurer la disponibilité et la protection des sites web.
+- Prévoir un plan de reprise après sinistre pour minimiser les temps d'arrêt en cas de panne ou de catastrophe.
+
+
+
+## 7. Bibliographie :
+
+[1] "Nginx Documentation." Nginx, https://nginx.org/en/docs/, consulté le 25/05/2023.
+
+[2] "Apache HTTP Server Documentation." Apache HTTP Server, https://httpd.apache.org/docs/, consulté le 25/05/2023.
+
+[3] "Microsoft IIS Documentation." Microsoft, https://docs.microsoft.com/en-us/iis/, consulté le 25/05/2023.
+
+[4] "LiteSpeed Web Server Documentation." LiteSpeed Technologies, https://www.litespeedtech.com/docs/, consulté le 25/05/2023.
+
+[5] "Choosing the Right Web Server for Your Needs." DigitalOcean, https://www.digitalocean.com/community/tutorials/choosing-the-right-web-server-for-your-needs, consulté le 26/05/2023.
+
+
+
+
+
