@@ -15,8 +15,11 @@
 Le principal choix architectural concerne la gestion du serveur mail : devrions-nous mettre en place notre propre serveur mail ou utiliser un service externe ? La mise en place de notre propre serveur pourrait être plus complexe en termes de mise en place et de maintenance, mais nous donnerait un contrôle total sur la sécurité. Un service externe pourrait être plus facile à mettre en place et à maintenir, mais serait probablement plus coûteux. De plus, il y a des implications sur la manière dont on gère les utilisateurs (par exemple, via des utilisateurs Unix, une base de données, un fichier, etc.) et les boîtes mail.
 
 # 4. Choix des solutions logicielles :
+Conformément à la requête du client, nous avons besoin d'une solution logicielle gérant intégralement les protocoles SMTP ainsi que POP/IMAP.
+Plusieurs options sont disponibles sur le marché, mais nous avons opté pour Postfix pour la gestion du protocole SMTP et Dovecot pour les protocoles POP3 et IMAP. En outre, la combinaison Dovecot-Postfix est avantageuse grâce aux outils natifs qui facilitent leur configuration conjointe.
+Parmi les alternatives à Dovecot, nous aurions pu envisager Courier Mail Server ou Cyrus IMAP. Ces deux-là constituent les principaux rivaux de Dovecot. Cependant, ils occupent une faible part de marché face à la dominance de Dovecot. En matière d'interopérabilité et de simplicité d'usage, Dovecot demeure la référence en tant que solution serveur mail.
 * Un logiciel de gestion des protocoles POP/IMAP et SMTP est nécessaire. Dovecot [1] et Postfix [2] sont d'excellentes solutions car elles sont dotées d'outils qui facilitent la configuration. Postfix gère le protocole SMTP [3] et Dovecot les protocoles POP/IMAP [4].
-* OfflineIMAP peut être utilisé pour permettre aux employés de consulter leurs mails même lorsqu'ils sont hors ligne.
+* En ce qui concerne la sauvegarde des données, une méthode efficace consiste à utiliser des outils comme OfflineIMAP, spécialisé dans la récupération de données. Il est possible de déployer ce logiciel dans un environnement cloud via Docker, ce qui garantit une meilleure isolation et renforce ainsi la sécurité.
 * Pour consulter leurs mails, les employés peuvent utiliser Outlook, qui est une solution largement utilisée et reconnue.
 * Il est important de noter que tous ces logiciels sont gratuits et open-source, ce qui est un critère important pour notre organisation.
 
