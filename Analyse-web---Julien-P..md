@@ -70,26 +70,6 @@ Après avoir évalué les différentes options logicielles pour notre projet, no
 
 Ces considérations nous ont confortés dans notre décision d'adopter Apache pour ce projet.
 
-## 6. Configuration et administration :
-
-La configuration et l'administration du serveur web Nginx peuvent être effectuées en suivant les bonnes pratiques recommandées par le fournisseur et en référençant la documentation officielle. 
-Voici quelques éléments de configuration et d'administration à considérer :
-
-- Installation et configuration de Nginx sur les serveurs web.
-- Configuration des fichiers de virtual hosts pour chaque site web hébergé.
-- Configuration des paramètres de sécurité, tels que l'utilisation de SSL/TLS, la gestion des certificats et la configuration des pare-feux applicatifs.
-- Surveillance régulière des journaux d'accès et d'erreur pour détecter les problèmes potentiels.
-- Mise à jour régulière de Nginx en installant les mises à jour de sécurité et les correctifs recommandés.
-- Il est recommandé de se référer à la documentation officielle de Nginx et de consulter des ressources supplémentaires spécialisées pour obtenir des informations détaillées sur la configuration et l'administration spécifiques à Nginx.
-
-Dans le cadre de l'administration et de la configuration des machines et des serveurs, il est important de prendre en compte les éléments suivants :
-- Sélectionner des machines et des serveurs adaptés aux besoins de l'entreprise en termes de capacité, de performance et de sécurité.
-- Définir les configurations matérielles telles que la quantité de mémoire RAM, la puissance du processeur, la capacité de stockage, etc.
-- Mettre en place des sauvegardes régulières des données pour assurer la disponibilité et la protection des sites web.
-- Prévoir un plan de reprise après sinistre pour minimiser les temps d'arrêt en cas de panne ou de catastrophe.
-
-
-
 ## 7. Bibliographie :
 
 [1] "Nginx Documentation." Nginx, https://nginx.org/en/docs/, consulté le 25/05/2023.
