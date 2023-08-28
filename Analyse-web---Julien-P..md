@@ -70,7 +70,7 @@ Après avoir évalué les différentes options logicielles pour notre projet, no
 
 Ces considérations nous ont confortés dans notre décision d'adopter Apache pour ce projet.
 
-## 7. Bibliographie :
+## 6. Bibliographie :
 
 [1] "Nginx Documentation." Nginx, https://nginx.org/en/docs/, consulté le 25/05/2023.
 
