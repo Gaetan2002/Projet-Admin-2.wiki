@@ -2,6 +2,8 @@
  - Délocalisation des services dans le cloud de l'entreprise.
  - Mise en œuvre des services conteneurisés sur l'hébergement choisi.
  - Accès aux services interne à distance (adressage, sécurisation des accès VPN,...).
+ - Plateforme en ligne d'exposition accessible depuis l'extérieur.
+ - Plateforme numérique B2B destinée aux partenaires de Woodytoys.
 
 ## 2. Identification des besoins techniques
  - Pour répondre au besoins cité si dessus il faudra mettre en place les éléments suivants: 
