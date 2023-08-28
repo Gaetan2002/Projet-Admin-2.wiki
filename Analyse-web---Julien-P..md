@@ -48,21 +48,15 @@ Pour l'infrastructure réseau de WoodyToys, il est important de déterminer les 
                        |
                        |
               +-------------------+
-              | Serveur Web 2     |
-              |                   |
-              |  IP: xxx.xxx.xxx  |
-              +-------------------+
-                       |
-                       |
-                       |
-              +-------------------+
               | Serveur de Base   |
               | de Données        |
               |                   |
               |  IP: xxx.xxx.xxx  |
               +-------------------+
 
-Dans cette configuration, WoodyToys utilisera deux serveurs web dédiés (Serveur Web 1 et Serveur Web 2) pour héberger les sites web, et un serveur de base de données dédié pour stocker les données utilisées par les sites. Chaque serveur aura une adresse IP unique pour faciliter la gestion et les communications.
+Dans cette configuration, WoodyToys utilisera un serveur web dédié (Serveur Web 1) pour héberger les sites web, et un serveur de base de données dédié pour stocker les données utilisées par les sites. Chaque serveur aura une adresse IP unique pour faciliter la gestion et les communications.
+
+Avec Apache, un même serveur web peut héberger plusieurs sites. Ainsi, il est capable de fournir le site approprié en fonction de la demande d'accès.
 
 Les détails spécifiques de configuration du réseau, tels que l'adressage IP, les sous-réseaux et les autres paramètres réseau, devront être définis en fonction des besoins et des exigences de l'entreprise.
 
