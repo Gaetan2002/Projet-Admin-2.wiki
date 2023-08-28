@@ -25,10 +25,10 @@ Il faut donc :
 - Trouver comment héberger les sites et la base de données
 
 ## 3. Choix Architecturaux :
-Serveur web:
+**Serveur web:**
 * Apache est un serveur web open-source et gratuit, comptant parmi les plus populaires au monde. Grâce à des mises à jour régulières, il maintient sa position à l'avant-garde de la technologie. Reconnu pour sa modularité et sa simplicité d'utilisation, il offre la possibilité d'intégrer des fonctionnalités additionnelles. Sa large utilisation a engendré une documentation riche et exhaustive, rendant ainsi aisée la recherche d'exemples pratiques.
 * NGINX est également un serveur web open-source, qui sert aussi de proxy inverse, et jouit d'une popularité croissante. Contrairement à Apache, NGINX est davantage optimisé pour gérer des performances élevées et traiter un volume de trafic important, même si ce n'est pas un critère primordial pour notre projet B2B. Il est compatible avec plusieurs systèmes d'exploitation, augmentant ainsi son accessibilité. Bien qu'initialement peu connu car d'origine russe, il a été traduit en anglais pour le rendre accessible à une audience mondiale.
-Serveur de base de données:
+**Serveur de base de données:**
 Conformément aux exigences du client, notre choix pour le système de gestion de base de données se porte sur MySQL. Effectivement, MySQL est un système open-source largement adopté pour les applications web. Il est reconnu pour sa rapidité, sa fiabilité et sa facilité d'utilisation. Un autre avantage notable est sa compatibilité avec de nombreux langages de programmation, notamment le PHP – qui sera utilisé pour développer deux de nos sites web. De plus, il est fonctionnel sur divers systèmes d'exploitation.
 
 ## 4. Infrastructure réseau :
