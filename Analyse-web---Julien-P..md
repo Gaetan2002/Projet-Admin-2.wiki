@@ -61,42 +61,14 @@ Avec Apache, un même serveur web peut héberger plusieurs sites. Ainsi, il est 
 Les détails spécifiques de configuration du réseau, tels que l'adressage IP, les sous-réseaux et les autres paramètres réseau, devront être définis en fonction des besoins et des exigences de l'entreprise.
 
 ## 5. Choix du serveur web :
-### 5.1. Identification des critères de sélection :
 
-Il est important d'identifier des critères de sélection objectifs et conformes aux besoins de WoodyToys. Voici quelques critères pertinents à considérer :
+Après avoir évalué les différentes options logicielles pour notre projet, nous avons décidé d'opter pour Apache en tant que serveur web et MySQL pour la gestion de la base de données. Notre choix en faveur d'Apache repose sur plusieurs raisons clés :
 
-- Performance : évaluer la capacité du serveur web à gérer efficacement le trafic attendu et à fournir des temps de réponse rapides.
-- Sécurité : évaluer les fonctionnalités de sécurité offertes par le serveur web, telles que le support SSL/TLS, la gestion des certificats et les pare-feu applicatifs.
-- Fiabilité : prendre en compte la réputation et la stabilité du serveur web, en s'appuyant sur des retours d'expérience d'autres utilisateurs et des statistiques de disponibilité.
-- Support des technologies nécessaires : vérifier si le serveur web prend en charge les technologies utilisées dans les sites web de WoodyToys, telles que PHP, MySQL, etc.
-- Facilité de configuration et de gestion : évaluer la convivialité de l'interface d'administration et la facilité de configuration du serveur web.
-- Évolutivité : évaluer la capacité du serveur web à s'adapter à une augmentation future des besoins de l'entreprise.
+1. Historique de fiabilité : Apache existe depuis plus longtemps que certains de ses concurrents, attestant de sa fiabilité et de sa robustesse à travers le temps.
+2. Pertinence pour notre projet : Alors que NGINX excelle dans la gestion de performances élevées, notre site cible principalement des revendeurs et n'a pas besoin de gérer un trafic massif. Apache répond amplement à nos besoins.
+3. Documentation et communauté : La documentation complète d'Apache sera un atout majeur pour nous. De plus, sa large communauté active nous assurera un soutien en cas de défis ou de problèmes techniques.
 
-
-
-### 5.2. Collecte d'informations et analyse comparative :
-
-Pour collecter des informations et effectuer une analyse comparative, il est recommandé de consulter des sources fiables telles que les sites web des fournisseurs, les évaluations d'experts et les retours d'expérience d'autres utilisateurs. Voici une liste de serveurs web populaires à considérer :
-
-- Apache HTTP Server [2] : Un serveur web open source largement utilisé, offrant une grande flexibilité et une large communauté de soutien.
-- Nginx [1]: Un serveur web léger et performant, adapté aux sites à fort trafic et aux architectures distribuées.
-- Microsoft IIS [3] : Un serveur web développé par Microsoft, souvent utilisé avec des technologies Microsoft telles que ASP.NET.
-- LiteSpeed [4] : Un serveur web haute performance, réputé pour sa rapidité et son efficacité énergétique.
-En analysant ces options en fonction des critères identifiés, il est possible de créer un tableau comparatif pour faciliter la prise de décision :
-
-
-| Serveur Web       | Performance | Sécurité | Fiabilité | Support des technologies | Facilité de gestion | Évolutivité | 
-| ---               |     :-:     |   :-:    |    :-:    |           :-:            |          :-:        |      :-:    |
-| Apache HTTP Server|     4/5	  |   3/5    |	  4/5	 |           5/5	    |          4/5	  |      4/5    |
-| Nginx	            |     5/5	  |   4/5    |    4/5	 |           4/5	    |          4/5	  |      5/5    |
-| Microsoft IIS	    |     3/5	  |   4/5    |    3/5	 |           3/5	    |          3/5	  |      3/5    |
-| LiteSpeed	    |     5/5	  |   5/5    |    5/5	 |           4/5	    |          4/5	  |      5/5    |
-
-
-### 5.3. Recommandation :
-
-En fonction de l'analyse comparative, nous recommandons d'utiliser Nginx comme serveur web pour les sites web de WoodyToys. Nginx offre de bonnes performances, une sécurité solide, une fiabilité élevée, un bon support des technologies nécessaires, une facilité de gestion et une évolutivité élevée.
-
+Ces considérations nous ont confortés dans notre décision d'adopter Apache pour ce projet.
 
 ## 6. Configuration et administration :
 
