@@ -13,8 +13,6 @@ Pour répondre au besoins cité si dessus il faudra mettre en place les élémen
  - Choix de technologie qui respecte la contrainte du développement durable.
  - Configuration de protocoles de sécurité.
  - Configuration de compte utilisateur et de politique de sécurité.
- - Tester le système d'accès à distance.
- - Optimisation du système d'accès à distance pour maximiser les performances.
 
 ## 3. Identification des choix architecturaux à poser: 
  - Discussion des alternatives possibles pour les différents type de réseau Docker [[1]](https://docs.rocheralexandre.com/docker/reseauDocker/) [[2]](https://devopssec.fr/article/fonctionnement-manipulation-reseau-docker):
