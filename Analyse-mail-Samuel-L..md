@@ -24,9 +24,11 @@ Parmi les alternatives à Dovecot, nous aurions pu envisager Courier Mail Server
 * Il est important de noter que tous ces logiciels sont gratuits et open-source, ce qui est un critère important pour notre organisation.
 
 # 5. Synthèse de la solution finale et de son architecture :
-La solution finale consiste à mettre en place un serveur mail interne utilisant Dovecot et Postfix pour gérer les protocoles de messagerie. Les employés pourront accéder à leurs mails via Outlook, que ce soit sur site ou à distance. Des sauvegardes régulières seront mises en place pour garantir l'intégrité des données. Cette solution offre un bon équilibre entre le contrôle, la flexibilité et le coût.
-
-Dans le choix de l'architecture, nous avons décidé de mettre en place notre propre serveur mail, notamment pour des raisons de contrôle de la sécurité et de gestion personnalisée des utilisateurs et des boîtes mail. Cette décision a été prise après avoir considéré les avantages et inconvénients de chaque option et en se basant sur des critères clairement identifiés comme la facilité d'administration, le coût, le contrôle sur la sécurité et l'évolutivité.
+* Premièrement, procédez à l'installation d'un serveur mail dans des conteneurs sur le cloud, en l'occurrence Postfix. Celui-ci gérera l'envoi des mails via le protocole SMTP, tandis que Dovecot s'occupera de la gestion des boîtes aux lettres en utilisant les protocoles POP/IMAP. Ces deux outils jouissent d'une large popularité et sont disponibles en open source.
+* Après avoir installé Postfix et Dovecot, procédez à leur configuration selon vos exigences. Dans Postfix, ajustez les paramètres fondamentaux tels que le nom de domaine, les restrictions liées à l'envoi, les configurations de sécurité, entre autres. Quant à Dovecot, configurez les paramètres liés au stockage, établissez les restrictions d'accès et définissez les protocoles à mettre en œuvre, etc.
+* Une fois Postfix et Dovecot paramétrés, mettez en place des comptes de messagerie pour les membres de l'équipe WoodyToys en suivant le format [nom.prenom@woodytoys.be](mailto:nom.prenom@woodytoys.be). Avec Dovecot, établissez une boîte mail associée à chaque compte utilisateur. Pensez aussi à configurer des adresses électroniques génériques telles que [contact@woodytoys.be](mailto:contact@woodytoys.be) et [b2b@woodytoys.be](mailto:b2b@woodytoys.be).
+* Après la configuration des comptes de messagerie, procédez à l'installation et la configuration d'un client mail sur les postes informatiques des employés. Pour notre situation, nous utiliserons Microsoft Outlook.
+* Pour conclure, instaurez un système de sauvegarde périodique des serveurs mail et des boîtes mail des utilisateurs en utilisant OfflineIMAP. Ceci garantira que les informations ne soient pas perdues en cas d'incident.
 
 # 6. Bibliographie :
 1. Dovecot. Disponible à : https://www.dovecot.org/. Consulté le 3 juin 2023.
