@@ -7,6 +7,7 @@
 
 # 2. Identification des besoins techniques découlant de l'étape précédente :
 * Un serveur mail capable de gérer les adresses mail des employés et les adresses génériques, supportant les protocoles IMAP et SMTP.
+* Une infrastructure pour permettre aux employés d'accéder à leur mail depuis les postes de l'entreprise, ainsi qu'en déplacement ou à domicile (par exemple, un serveur de messagerie accessible via Internet), d’où le protocole IMAP et le protocole POP3
 * Des sauvegardes régulières des mails et des données pour assurer l'intégrité des données en cas de panne ou de perte de données.
 * Une infrastructure permettant aux employés d'accéder à leurs mails, que ce soit sur site ou à distance.
 
